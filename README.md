@@ -4,7 +4,7 @@ Six free prompts to ask an AI assistant for everyday scripts. Use them to automa
 
 **Unofficial, by The Drunk Kraken.** These prompts write scripts in [Blood](https://github.com/anomalyco/blood), a new programming language.
 
-> **Heads up: Blood is pre-alpha.** These materials use Blood 0.0.28. Blood changes often, and a newer version may break these scripts. Check your version with `blood --version`.
+> **Heads up: Blood is pre-alpha.** These materials use Blood 0.0.30. Blood changes often, and a newer version may break these scripts. Check your version with `blood --version`.
 
 **[Start on Blood Harbor](https://drunk-kraken.github.io/blood-harbor/start/?utm_source=github&utm_medium=repo&utm_campaign=blood-ene&utm_content=ai-prompts-for-small-scripts-intro)** if you've never installed Blood or run a script.
 
@@ -15,12 +15,12 @@ Six free prompts to ask an AI assistant for everyday scripts. Use them to automa
 3. Read the answer before running it. Run it first on a copy of your files or on sample data.
 4. Check it with `blood test` and `blood run`.
 
-The first five prompts come from the free Blood Harbor guides. The guide scripts were tested with Blood 0.0.28; an AI may write a different script each time, so test whatever it gives you. Don't paste private information into an AI assistant.
+The first five prompts come from the free Blood Harbor guides. The guide scripts were tested with Blood 0.0.30; an AI may write a different script each time, so test whatever it gives you. Don't paste private information into an AI assistant.
 
 ## 1. Batch rename photos
 
 ```text
-Write a small script in the Blood programming language, version 0.0.28.
+Write a small script in the Blood programming language, version 0.0.30.
 Task: rename every file in a folder called "photos" to numbered names like trip-01.jpg, trip-02.png.
 Rules:
 - Sort the files by their current name before numbering.
@@ -29,7 +29,7 @@ Rules:
 - By default, only print what would change. Rename only when I run: blood run -- go
 - Use mv -n so no existing file is overwritten.
 - If the photos folder is missing, print a short friendly message instead of a crash.
-Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
+Follow the Blood 0.0.30 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ```
 
 [See the free guide and a working example](https://drunk-kraken.github.io/blood-harbor/guides/batch-rename-photos/?utm_source=github&utm_medium=repo&utm_campaign=blood-ene&utm_content=ai-prompts-for-small-scripts-batch-rename-photos).
@@ -37,14 +37,14 @@ Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ## 2. Count words in a text file
 
 ```text
-Write a small script in the Blood programming language, version 0.0.28.
+Write a small script in the Blood programming language, version 0.0.30.
 Task: count the words and lines in a text file.
 Rules:
 - If I run: blood run -- myfile.txt, count myfile.txt.
 - If I give no file name, count notes.txt.
 - Print one line like: notes.txt: 18 words, 3 lines
 - If the file cannot be read, print a short friendly message and stop.
-Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
+Follow the Blood 0.0.30 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ```
 
 [See the free guide and a working example](https://drunk-kraken.github.io/blood-harbor/guides/count-words-in-a-text-file/?utm_source=github&utm_medium=repo&utm_campaign=blood-ene&utm_content=ai-prompts-for-small-scripts-count-words-in-a-text-file).
@@ -52,7 +52,7 @@ Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ## 3. Random dinner generator
 
 ```text
-Write a small script in the Blood programming language, version 0.0.28.
+Write a small script in the Blood programming language, version 0.0.30.
 Task: pick tonight's dinner at random from a list in a file called ideas.txt, one idea per line.
 Rules:
 - blood run picks one idea and prints: Tonight's dinner: Tacos
@@ -60,7 +60,7 @@ Rules:
 - Skip empty lines.
 - If ideas.txt is empty, print a short friendly message.
 - If ideas.txt is missing, print a short friendly message instead of a crash.
-Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
+Follow the Blood 0.0.30 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ```
 
 [See the free guide and a working example](https://drunk-kraken.github.io/blood-harbor/guides/random-dinner-generator/?utm_source=github&utm_medium=repo&utm_campaign=blood-ene&utm_content=ai-prompts-for-small-scripts-random-dinner-generator).
@@ -68,7 +68,7 @@ Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ## 4. Sum a CSV by category
 
 ```text
-Write a small script in the Blood programming language, version 0.0.28.
+Write a small script in the Blood programming language, version 0.0.30.
 Task: read a CSV with two columns, category and value, and print the total for each category.
 Example input:
 category,value
@@ -83,7 +83,7 @@ Rules:
 - Sort the categories alphabetically.
 - Ignore invalid rows and print the line number of each one.
 - If the file is missing, print a short friendly message.
-Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
+Follow the Blood 0.0.30 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ```
 
 [See the free guide and a working example](https://drunk-kraken.github.io/blood-harbor/guides/sum-by-category-csv/?utm_source=github&utm_medium=repo&utm_campaign=blood-ene&utm_content=ai-prompts-for-small-scripts-sum-by-category-csv).
@@ -91,7 +91,7 @@ Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ## 5. Shopping list in the terminal
 
 ```text
-Write a small script in the Blood programming language, version 0.0.28.
+Write a small script in the Blood programming language, version 0.0.30.
 Task: keep a shopping list in a text file called shopping.txt.
 Rules:
 - blood run shows a numbered list and says which items I still need and which I bought.
@@ -100,7 +100,7 @@ Rules:
 - blood run -- clear asks for confirmation.
 - blood run -- clear yes empties the whole list.
 - Save the list after every change.
-Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
+Follow the Blood 0.0.30 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ```
 
 [See the free guide and a working example](https://drunk-kraken.github.io/blood-harbor/guides/simple-shopping-list-terminal/?utm_source=github&utm_medium=repo&utm_campaign=blood-ene&utm_content=ai-prompts-for-small-scripts-simple-shopping-list-terminal).
@@ -108,10 +108,10 @@ Follow the Blood 0.0.28 syntax in AGENTS.md. Do not use syntax from Rust or Go.
 ## 6. Get help when the AI's script doesn't work
 
 ```text
-I'm a beginner. This small Blood 0.0.28 script shows an error.
+I'm a beginner. This small Blood 0.0.30 script shows an error.
 Explain the error in plain English, suggest the smallest fix, and show me the corrected script.
 Don't remove any preview or confirmation step that protects my files.
-Follow the Blood 0.0.28 syntax in AGENTS.md.
+Follow the Blood 0.0.30 syntax in AGENTS.md.
 
 My script:
 [paste your script here]
